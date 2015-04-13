@@ -1,10 +1,10 @@
 ==Welcome to the Wiki of the ''Protection Profile for MDM Agents''==
 ===Where's the Current Document?===
 A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
-* [http://common-criteria.rhcloud.com/webbrowser/output/mdmagent.html Traditional Form] 
-* [http://common-criteria.rhcloud.com/webbrowser/output/mdmagent.html?expand=on Traditional Form w/ Assurance Activities Expanded]
-* [http://common-criteria.rhcloud.com/webbrowser/output/mdmagent-table.html Tabular Form]  
-* [http://common-criteria.rhcloud.com/webbrowser/output/mdmagent-table-reqs.html Simplified, Requirements-only Form] (easiest for quick scoping) 
+* [http://common-criteria.rhcloud.com/mdmagent/output/mdmagent.html Traditional Form] 
+* [http://common-criteria.rhcloud.com/mdmagent/output/mdmagent.html?expand=on Traditional Form w/ Assurance Activities Expanded]
+* [http://common-criteria.rhcloud.com/mdmagent/output/mdmagent-table.html Tabular Form]  
+* [http://common-criteria.rhcloud.com/mdmagent/output/mdmagent-table-reqs.html Simplified, Requirements-only Form] (easiest for quick scoping) 
 
 It is updated every minute based on the most recent push to GitHub.
 
